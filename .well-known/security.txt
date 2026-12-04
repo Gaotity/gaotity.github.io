@@ -1,0 +1,4 @@
+Contact: mailto:security@gaotity.com
+Expires: 2027-11-30T00:00:00Z
+Preferred-Languages: zh, en
+Canonical: https://gaotity.com/.well-known/security.txt
